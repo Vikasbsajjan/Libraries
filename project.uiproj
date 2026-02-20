@@ -1,0 +1,6 @@
+{
+  "Name": "open vm library",
+  "ProjectType": "Library",
+  "Description": "Blank Library",
+  "MainFile": "NewActivity.xaml"
+}
